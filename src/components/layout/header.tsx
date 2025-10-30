@@ -31,26 +31,9 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-20 items-center">
-        <div className="mr-4 hidden md:flex">
-          <Link href="/" className="mr-6">
-            <Logo />
-          </Link>
-          <nav className="flex items-center space-x-6 text-sm font-medium">
-            {navLinks.map((link) => (
-              <Link
-                key={link.label}
-                href={link.href}
-                className="transition-colors hover:text-primary text-foreground/60"
-              >
-                {link.label}
-              </Link>
-            ))}
-          </nav>
-        </div>
-
-        {/* Mobile Menu */}
-        <div className="md:hidden">
+      <div className="container flex h-24 items-center justify-between">
+        {/* Mobile Menu & Logo */}
+        <div className="flex items-center md:hidden">
             <Sheet open={isMenuOpen} onOpenChange={setMenuOpen}>
               <SheetTrigger asChild>
                 <Button variant="ghost" size="icon">
@@ -83,15 +66,38 @@ export default function Header() {
               </SheetContent>
             </Sheet>
         </div>
+        
+        {/* Desktop Logo */}
+        <div className="hidden md:flex">
+          <Link href="/">
+            <Logo />
+          </Link>
+        </div>
 
-
-        <div className="flex flex-1 items-center justify-between md:justify-end space-x-2">
-            <div className="md:hidden">
-                <Link href="/">
-                    <Logo />
+        {/* Centered Desktop Navigation */}
+        <div className="hidden md:flex flex-1 justify-center">
+            <nav className="flex items-center space-x-6 text-sm font-medium">
+              {navLinks.map((link) => (
+                <Link
+                  key={link.label}
+                  href={link.href}
+                  className="transition-colors hover:text-primary text-foreground/60"
+                >
+                  {link.label}
                 </Link>
-            </div>
-          <div className="flex items-center space-x-2">
+              ))}
+            </nav>
+        </div>
+        
+        {/* Mobile Logo (center) */}
+        <div className="md:hidden">
+            <Link href="/">
+                <Logo />
+            </Link>
+        </div>
+
+        {/* Actions */}
+        <div className="flex items-center space-x-2">
             <Button asChild variant="ghost" size="icon" className="relative">
                 <Link href="/cart">
                 <ShoppingCart className="h-5 w-5" />
@@ -111,7 +117,6 @@ export default function Header() {
                 <Link href="/signup">Sign Up</Link>
                 </Button>
             </div>
-          </div>
         </div>
       </div>
     </header>
