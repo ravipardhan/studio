@@ -37,7 +37,7 @@ export default function Header() {
           <nav className="flex items-center space-x-6 text-sm font-medium">
             {navLinks.map((link) => (
               <Link
-                key={link.href}
+                key={link.label}
                 href={link.href}
                 className="transition-colors hover:text-primary text-foreground/60"
               >
@@ -67,7 +67,7 @@ export default function Header() {
                 <div className="flex flex-col space-y-4 mt-6">
                   {navLinks.map((link) => (
                     <Link
-                      key={link.href}
+                      key={link.label}
                       href={link.href}
                       className="text-lg"
                       onClick={() => setMenuOpen(false)}
