@@ -160,16 +160,15 @@ export default function Home() {
             </div>
           </div>
            <div className="hidden lg:flex items-center justify-center">
-             {heroImage && (
-                <Image
-                    src={heroImage.imageUrl}
-                    alt={heroImage.description}
-                    data-ai-hint={heroImage.imageHint}
-                    width={500}
-                    height={500}
-                    className="object-cover rounded-xl shadow-2xl"
-                />
-             )}
+             <div className="aspect-video w-full max-w-xl">
+                <iframe
+                    className="w-full h-full rounded-xl shadow-2xl"
+                    src="https://www.youtube.com/embed/_ReDEzhW5mQ"
+                    title="YouTube video player"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                ></iframe>
+            </div>
           </div>
         </div>
       </section>
