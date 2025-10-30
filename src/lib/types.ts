@@ -21,10 +21,9 @@ export type Course = {
 
 export type Testimonial = {
   name: string;
-  title: string;
+  username: string;
   quote: string;
   avatarId: string;
-  rating: number;
 };
 
 export type CartItem = {

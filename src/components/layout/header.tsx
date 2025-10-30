@@ -16,8 +16,9 @@ import {
 
 const navLinks = [
   { href: '/courses', label: 'Courses' },
+  { href: '/#pricing', label: 'Pricing' },
+  { href: '/faq', label: 'FAQ' },
   { href: '/contact', label: 'Contact' },
-  { href: '/dashboard', label: 'Dashboard' },
 ];
 
 export default function Header() {
@@ -37,7 +38,7 @@ export default function Header() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="transition-colors hover:text-foreground/80 text-foreground/60"
+                className="transition-colors hover:text-primary text-foreground/60"
               >
                 {link.label}
               </Link>
@@ -73,31 +74,40 @@ export default function Header() {
                       {link.label}
                     </Link>
                   ))}
+                   <hr/>
+                   <Link href="/dashboard" className="text-lg" onClick={() => setMenuOpen(false)}>Dashboard</Link>
                 </div>
               </SheetContent>
             </Sheet>
         </div>
 
 
-        <div className="flex flex-1 items-center justify-end space-x-2">
-          <Button asChild variant="ghost" size="icon" className="relative">
-            <Link href="/cart">
-              <ShoppingCart className="h-5 w-5" />
-              {totalItems > 0 && (
-                <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-accent text-xs font-bold text-accent-foreground">
-                  {totalItems}
-                </span>
-              )}
-              <span className="sr-only">Shopping Cart</span>
-            </Link>
-          </Button>
-          <div className="hidden sm:flex items-center space-x-2">
-            <Button variant="ghost" asChild>
-              <Link href="/login">Log In</Link>
+        <div className="flex flex-1 items-center justify-between md:justify-end space-x-2">
+            <div className="md:hidden">
+                <Link href="/">
+                    <Logo />
+                </Link>
+            </div>
+          <div className="flex items-center space-x-2">
+            <Button asChild variant="ghost" size="icon" className="relative">
+                <Link href="/cart">
+                <ShoppingCart className="h-5 w-5" />
+                {totalItems > 0 && (
+                    <span className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-accent text-xs font-bold text-accent-foreground">
+                    {totalItems}
+                    </span>
+                )}
+                <span className="sr-only">Shopping Cart</span>
+                </Link>
             </Button>
-            <Button asChild className="bg-primary hover:bg-primary/90">
-              <Link href="/signup">Sign Up</Link>
-            </Button>
+            <div className="hidden sm:flex items-center space-x-2">
+                <Button variant="ghost" asChild>
+                <Link href="/login">Log In</Link>
+                </Button>
+                <Button asChild>
+                <Link href="/signup">Sign Up</Link>
+                </Button>
+            </div>
           </div>
         </div>
       </div>
