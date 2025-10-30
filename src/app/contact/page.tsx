@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import { useFormState, useFormStatus } from 'react-dom';
+import { useActionState, useTransition } from 'react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
@@ -14,17 +14,17 @@ import { useToast } from '@/hooks/use-toast';
 import placeholderImages from '@/lib/placeholder-images.json';
 
 function SubmitButton() {
-  const { pending } = useFormStatus();
+  const [isPending, startTransition] = useTransition();
   return (
-    <Button type="submit" className="w-full" disabled={pending}>
-      {pending ? 'Sending...' : 'Send Message'}
+    <Button type="submit" className="w-full" disabled={isPending}>
+      {isPending ? 'Sending...' : 'Send Message'}
     </Button>
   );
 }
 
 export default function ContactPage() {
   const initialState: ContactFormState = { message: '', success: false };
-  const [state, formAction] = useFormState(submitContactForm, initialState);
+  const [state, formAction] = useActionState(submitContactForm, initialState);
   const { toast } = useToast();
 
   useEffect(() => {

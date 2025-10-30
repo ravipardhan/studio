@@ -1,8 +1,7 @@
 "use client"
 
-import { useState } from "react"
+import { useActionState, useTransition } from "react";
 import { Wand2 } from "lucide-react"
-import { useFormState, useFormStatus } from "react-dom"
 import { Button } from "@/components/ui/button"
 import { Textarea } from "@/components/ui/textarea"
 import { courses } from "@/lib/data"
@@ -33,10 +32,10 @@ async function getRecommendations(
 }
 
 function SubmitButton() {
-  const { pending } = useFormStatus()
+  const [isPending] = useTransition();
   return (
-    <Button type="submit" size="lg" disabled={pending}>
-      {pending ? (
+    <Button type="submit" size="lg" disabled={isPending}>
+      {isPending ? (
         "Thinking..."
       ) : (
         <>
@@ -48,8 +47,8 @@ function SubmitButton() {
 }
 
 export default function CourseRecommender() {
-  const [state, formAction] = useFormState(getRecommendations, { courses: null, error: null })
-  const { pending } = useFormStatus()
+  const [state, formAction] = useActionState(getRecommendations, { courses: null, error: null })
+  const [isPending] = useTransition();
 
 
   return (
@@ -79,12 +78,12 @@ export default function CourseRecommender() {
             </div>
           </form>
 
-            {(pending || state.courses) && <div className="mt-8 pt-8 border-t">
+            {(isPending || state.courses) && <div className="mt-8 pt-8 border-t">
                 <h3 className="text-2xl font-bold font-headline text-center mb-6">
-                    {pending ? "Finding Your Courses..." : "Here are your recommended courses:"}
+                    {isPending ? "Finding Your Courses..." : "Here are your recommended courses:"}
                 </h3>
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-                    {pending ? (
+                    {isPending ? (
                         <>
                             <Skeleton className="h-96 w-full" />
                             <Skeleton className="h-96 w-full" />
