@@ -7,6 +7,12 @@
       "imageHint": "office collaboration"
     },
     {
+      "id": "about-hero",
+      "description": "A diverse team in a meeting, discussing ideas around a table.",
+      "imageUrl": "https://images.unsplash.com/photo-1573164574572-cb89e39749b4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHx0ZWFtJTIwbWVldGluZ3xlbnwwfHx8fDE3NjE5MDY4NTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "team meeting"
+    },
+    {
       "id": "course-1",
       "description": "A person writing a business plan on a whiteboard.",
       "imageUrl": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxidXNpbmVzcyUyMHBsYW58ZW58MHx8fHwxNzYxODI1OTI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -69,25 +75,25 @@
     {
       "id": "avatar-1",
       "description": "Avatar for Alex Johnson.",
-      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXBweSUyMHBlcnNvbnxlbnwwfHx8fDE3NjE3NjgxOTl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxoYXBweSUyMHBlcnNvbnxlbnwwfHx8fDE3NjE3NjgxOTl8MA&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "happy person"
     },
     {
       "id": "avatar-2",
       "description": "Avatar for Samantha Lee.",
-      "imageUrl": "https://images.unsplash.com/photo-1630939687530-241d630735df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21pbGluZyUyMHdvbWFufGVufDB8fHx8MTc2MTgwMTY1N3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1630939687530-241d630735df?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c21pbGluZyUyMHdvbWFufGVufDB8fHx8MTc2MTgwMTY1N3ww&ixlibrb-4.1.0&q=80&w=1080",
       "imageHint": "smiling woman"
     },
     {
       "id": "contact-hero",
       "description": "Customer service representative helping a client.",
-      "imageUrl": "https://images.unsplash.com/photo-1525182008055-f88b95ff7980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjdXN0b21lciUyMHNlcnZpY2V8ZW58MHx8fHwxNzYxODI1OTI1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1525182008055-f88b95ff7980?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxjdXN0b21lciUyMHNlcnZpY2V8ZW58MHx8fHwxNzYxODI1OTI1fDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "customer service"
     },
     {
       "id": "login-bg",
       "description": "An abstract geometric pattern in blue tones.",
-      "imageUrl": "https://images.unsplash.com/photo-1595411425732-e69c1abe2763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMHBhdHRlcm58ZW58MHx8fHwxNzYxODAzNDYwfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1595411425732-e69c1abe2763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhYnN0cmFjdCUyMHBhdHRlcm58ZW58MHx8fHwxNzYxODAzNDYwfDA&ixlib.rb-4.1.0&q=80&w=1080",
       "imageHint": "abstract pattern"
     }
   ]
