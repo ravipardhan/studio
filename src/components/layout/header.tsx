@@ -16,6 +16,7 @@ import {
 
 const navLinks = [
   { href: '/courses', label: 'Courses' },
+  { href: '/about', label: 'About' },
   { href: '/#pricing', label: 'Pricing' },
   { href: '/faq', label: 'FAQ' },
   { href: '/contact', label: 'Contact' },
