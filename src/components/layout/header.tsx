@@ -15,6 +15,7 @@ import {
 } from "@/components/ui/sheet"
 
 const navLinks = [
+  { href: '/', label: 'Home' },
   { href: '/courses', label: 'Courses' },
   { href: '/about', label: 'About' },
   { href: '/#pricing', label: 'Pricing' },
