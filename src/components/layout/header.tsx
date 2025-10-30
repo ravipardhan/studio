@@ -31,8 +31,8 @@ export default function Header() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-24 items-center justify-between">
-        {/* Mobile Menu & Logo */}
+      <div className="container flex h-20 items-center justify-between">
+        {/* Mobile Menu Trigger */}
         <div className="flex items-center md:hidden">
             <Sheet open={isMenuOpen} onOpenChange={setMenuOpen}>
               <SheetTrigger asChild>
@@ -75,19 +75,17 @@ export default function Header() {
         </div>
 
         {/* Centered Desktop Navigation */}
-        <div className="hidden md:flex flex-1 justify-center">
-            <nav className="flex items-center space-x-6 text-sm font-medium">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.label}
-                  href={link.href}
-                  className="transition-colors hover:text-primary text-foreground/60"
-                >
-                  {link.label}
-                </Link>
-              ))}
-            </nav>
-        </div>
+        <nav className="hidden md:flex flex-1 justify-center items-center space-x-6 text-sm font-medium">
+          {navLinks.map((link) => (
+            <Link
+              key={link.label}
+              href={link.href}
+              className="transition-colors hover:text-primary text-foreground/60"
+            >
+              {link.label}
+            </Link>
+          ))}
+        </nav>
         
         {/* Mobile Logo (center) */}
         <div className="md:hidden">
@@ -111,10 +109,15 @@ export default function Header() {
             </Button>
             <div className="hidden sm:flex items-center space-x-2">
                 <Button variant="ghost" asChild>
-                <Link href="/login">Log In</Link>
+                    <Link href="/login">Log In</Link>
                 </Button>
                 <Button asChild>
-                <Link href="/signup">Sign Up</Link>
+                    <Link href="/signup">Sign Up</Link>
+                </Button>
+            </div>
+            <div className="sm:hidden">
+                 <Button asChild size="sm">
+                    <Link href="/signup">Sign Up</Link>
                 </Button>
             </div>
         </div>
