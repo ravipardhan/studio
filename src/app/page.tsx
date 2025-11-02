@@ -109,6 +109,18 @@ const testimonials = [
     username: '@priya_s',
     quote: 'The 6-month program was a game-changer. It went deep into strategic planning, marketing funnels, and investor pitching. I built strong networks and even launched the first phase of my business by the end of the program.',
     avatarId: 'avatar-2'
+  },
+  {
+    name: 'Rohan Verma',
+    username: '@rohan_v',
+    quote: 'The 1-month course was the perfect starting point. It was concise, practical, and gave me the confidence to take the next step. The mentors were incredibly supportive and always available to answer questions.',
+    avatarId: 'avatar-1'
+  },
+    {
+    name: 'Anjali Sharma',
+    username: '@anjali_s',
+    quote: 'I enrolled in the 3-month program while juggling a full-time job, and the flexible schedule was a lifesaver. The content was top-notch, and I was able to apply what I learned directly to my side business. I\'ve already seen a significant increase in sales!',
+    avatarId: 'avatar-2'
   }
 ];
 
