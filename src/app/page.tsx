@@ -294,7 +294,7 @@ export default function Home() {
               return (
               <Card key={index} className="shadow-lg bg-card">
                 <CardContent className="p-6">
-                  <div className="flex items-start gap-4">
+                  <div className="flex items-center gap-4">
                     {avatar && 
                       <Avatar className="h-12 w-12 border-2 border-primary">
                         <AvatarImage src={avatar.imageUrl} alt={testimonial.name} data-ai-hint={avatar.imageHint} />
