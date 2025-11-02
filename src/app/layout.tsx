@@ -7,7 +7,7 @@ import Footer from '@/components/layout/footer';
 import { CartProvider } from '@/context/cart-provider';
 
 export const metadata: Metadata = {
-  title: 'CourseCraft - Master Business Entrepreneurship',
+  title: 'Growth Passives - Master Business Entrepreneurship',
   description: 'Your one-stop destination for top-tier business and entrepreneurship courses. Learn from industry experts and craft your success story.',
 };
 

@@ -164,7 +164,7 @@ export const testimonials: Testimonial[] = [
   {
     name: 'Alex Johnson',
     title: 'Founder, Tech Innovators Inc.',
-    quote: 'The Startup Fundamentals course was a game-changer for me. It provided a clear roadmap and gave me the confidence to finally launch my business. I couldn\'t have done it without CourseCraft!',
+    quote: 'The Startup Fundamentals course was a game-changer for me. It provided a clear roadmap and gave me the confidence to finally launch my business. I couldn\'t have done it without Growth Passives!',
     avatarId: 'avatar-1',
     rating: 5
   },
@@ -180,7 +180,7 @@ export const testimonials: Testimonial[] = [
 
 export const orders: Order[] = [
   {
-    id: 'CC-2024-001',
+    id: 'GP-2024-001',
     date: '2024-05-15',
     total: 99.99,
     status: 'Completed',
@@ -195,7 +195,7 @@ export const orders: Order[] = [
     ]
   },
   {
-    id: 'CC-2024-002',
+    id: 'GP-2024-002',
     date: '2024-06-01',
     total: 229.98,
     status: 'Completed',
@@ -217,7 +217,7 @@ export const orders: Order[] = [
     ]
   },
   {
-    id: 'CC-2024-003',
+    id: 'GP-2024-003',
     date: '2024-07-10',
     total: 199.99,
     status: 'Processing',
