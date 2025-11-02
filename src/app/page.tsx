@@ -221,7 +221,7 @@ export default function Home() {
                   <p className="text-lg font-medium">{plan.duration}</p>
                   <CardTitle className="text-2xl font-headline">{plan.title}</CardTitle>
                   <div className="text-4xl font-bold text-primary">{plan.price}</div>
-                  <p className="text-sm text-muted-foreground">{plan.period}</p>
+                  <p className="text-sm text-primary font-bold">{plan.period}</p>
                 </CardHeader>
                 <CardContent className="flex-1 space-y-4">
                   <ul className="space-y-2 text-sm text-muted-foreground">
