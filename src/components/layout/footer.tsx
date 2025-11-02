@@ -37,7 +37,7 @@ export default function Footer() {
                 <nav className="flex flex-col mt-4 space-y-2 text-sm text-muted-foreground">
                     <Link href="/terms-and-conditions" className="hover:text-primary">Terms & Conditions</Link>
                     <Link href="/privacy-policy" className="hover:text-primary">Privacy Policy</Link>
-                    <Link href="#" className="hover:text-primary">Refund Policy</Link>
+                    <Link href="/refund-policy" className="hover:text-primary">Refund Policy</Link>
                 </nav>
              </div>
         </div>
