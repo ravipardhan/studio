@@ -88,37 +88,31 @@ const coursePlans = [
 const testimonials = [
   {
     name: 'Kumar S.',
-    username: '@kumar',
     quote: 'I completed a 6-month intensive entrepreneurship accelerator course, and it transformed the way I think about business. The one-on-one mentorship and pitch sessions were invaluable. Highly recommended for passionate entrepreneurs.',
     avatarId: 'avatar-1'
   },
   {
     name: 'Meenakshi Mishra',
-    username: '@meenakshi_m',
     quote: 'I joined a 3-month basic Business Entrepreneurship course to understand the fundamentals, and it exceeded my expectations. The sessions were beginner-friendly yet insightful. This course gave me a strong foundation for my journey.',
     avatarId: 'avatar-2'
   },
   {
     name: 'Himanshu Jain',
-    username: '@himanshu_j',
     quote: 'The advanced course helped me move beyond the basics and focus on real growth strategies. What I appreciated most was the hands-on approach and live case studies that gave me practical knowledge. Definitely recommended!',
     avatarId: 'avatar-1'
   },
   {
     name: 'Priya Singh',
-    username: '@priya_s',
     quote: 'The 6-month program was a game-changer. It went deep into strategic planning, marketing funnels, and investor pitching. I built strong networks and even launched the first phase of my business by the end of the program.',
     avatarId: 'avatar-2'
   },
   {
     name: 'Rohan Verma',
-    username: '@rohan_v',
     quote: 'The 1-month course was the perfect starting point. It was concise, practical, and gave me the confidence to take the next step. The mentors were incredibly supportive and always available to answer questions.',
     avatarId: 'avatar-1'
   },
     {
     name: 'Anjali Sharma',
-    username: '@anjali_s',
     quote: 'I enrolled in the 3-month program while juggling a full-time job, and the flexible schedule was a lifesaver. The content was top-notch, and I was able to apply what I learned directly to my side business. I\'ve already seen a significant increase in sales!',
     avatarId: 'avatar-2'
   }
@@ -173,7 +167,7 @@ export default function Home() {
             </div>
           </div>
            <div className="hidden lg:flex items-center justify-center">
-             <div className="aspect-video w-full max-w-xl">
+             <div className="aspect-video w-full max-w-2xl">
                 <iframe
                     className="w-full h-full rounded-xl shadow-2xl"
                     src="https://www.youtube.com/embed/_ReDEzhW5mQ"
