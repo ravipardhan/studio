@@ -303,7 +303,6 @@ export default function Home() {
                     }
                     <div>
                       <CardTitle className="font-headline text-lg">{testimonial.name}</CardTitle>
-                      <CardDescription>{testimonial.username}</CardDescription>
                     </div>
                   </div>
                    <p className="text-muted-foreground italic mt-4">&quot;{testimonial.quote}&quot;</p>
