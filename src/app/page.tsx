@@ -1,4 +1,5 @@
 
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, CheckCircle, Star, Briefcase, Users, TrendingUp, BrainCircuit, Tag } from 'lucide-react';
@@ -89,7 +90,7 @@ const testimonials = [
   {
     name: 'Kumar S.',
     quote: 'I completed a 6-month intensive entrepreneurship accelerator course, and it transformed the way I think about business. The one-on-one mentorship and pitch sessions were invaluable. Highly recommended for passionate entrepreneurs.',
-    avatarId: 'avatar-1'
+    avatarId: 'avatar-kumar-s'
   },
   {
     name: 'Meenakshi Mishra',
