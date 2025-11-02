@@ -1,3 +1,4 @@
+
 import Link from 'next/link';
 import { Facebook, Twitter, Instagram, Youtube } from 'lucide-react';
 import { Button } from '../ui/button';
@@ -35,7 +36,7 @@ export default function Footer() {
                 <h3 className="font-bold font-headline">Legal</h3>
                 <nav className="flex flex-col mt-4 space-y-2 text-sm text-muted-foreground">
                     <Link href="#" className="hover:text-primary">Terms & Conditions</Link>
-                    <Link href="#" className="hover:text-primary">Privacy Policy</Link>
+                    <Link href="/privacy-policy" className="hover:text-primary">Privacy Policy</Link>
                     <Link href="#" className="hover:text-primary">Refund Policy</Link>
                 </nav>
              </div>
