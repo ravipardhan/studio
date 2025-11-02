@@ -153,7 +153,7 @@ export default function Home() {
             <p className="max-w-[600px] text-muted-foreground md:text-xl">
               We Provide The Best Professional Business Entrepreneurship Courses, from 1 to 6 months long.
             </p>
-            <div className="bg-primary text-primary-foreground p-4 rounded-lg flex items-center justify-center space-x-4">
+            <div className="bg-accent text-accent-foreground p-4 rounded-lg flex items-center justify-center space-x-4">
                 <Tag className="h-8 w-8 -rotate-45" />
                 <div>
                     <p className="font-bold text-xl">Up to 80% off</p>
