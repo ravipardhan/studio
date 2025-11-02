@@ -1,7 +1,7 @@
 
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowRight, CheckCircle, Star, Briefcase, Users, TrendingUp, BrainCircuit } from 'lucide-react';
+import { ArrowRight, CheckCircle, Star, Briefcase, Users, TrendingUp, BrainCircuit, Tag } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardFooter, CardHeader, CardTitle, CardDescription } from '@/components/ui/card';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
@@ -153,9 +153,12 @@ export default function Home() {
             <p className="max-w-[600px] text-muted-foreground md:text-xl">
               We Provide The Best Professional Business Entrepreneurship Courses, from 1 to 6 months long.
             </p>
-            <div className="bg-accent/20 border border-accent text-accent-foreground p-4 rounded-lg text-center">
-                <p className="font-bold text-lg">Up to 80% off</p>
-                <p>Starting at just ₹999 per Month</p>
+            <div className="bg-accent text-accent-foreground p-4 rounded-lg flex items-center justify-center space-x-4">
+                <Tag className="h-8 w-8 -rotate-45" />
+                <div>
+                    <p className="font-bold text-xl">Up to 80% off</p>
+                    <p className="text-sm">Starting at just ₹999 per Month</p>
+                </div>
             </div>
             <div className="flex flex-col gap-4 min-[400px]:flex-row">
               <Button asChild size="lg" className="bg-accent hover:bg-accent/90">
