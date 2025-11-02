@@ -46,7 +46,7 @@ const coursePlans = [
             'Certificate of Completion',
             'Incl. All Taxes',
         ],
-        popular: false,
+        popular: true,
     },
     {
         duration: '3 Months',
@@ -63,7 +63,7 @@ const coursePlans = [
             'Certificate of Completion',
             'Incl. All Taxes',
         ],
-        popular: true,
+        popular: false,
     },
     {
         duration: '6 Months',
