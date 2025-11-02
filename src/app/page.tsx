@@ -69,7 +69,7 @@ const coursePlans = [
     {
         duration: '6 Months',
         title: 'Advanced Business Course',
-        price: '₹2999',
+        price: '₹9999',
         period: 'Per Month',
         features: [
             '180 Lessons (30 Minutes Each)',
