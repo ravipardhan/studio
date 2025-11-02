@@ -218,7 +218,7 @@ export default function Home() {
               <Card key={index} className={`flex flex-col border-2 ${plan.popular ? 'border-primary' : ''} shadow-lg hover:shadow-2xl transition-shadow`}>
                 {plan.popular && <div className="bg-primary text-primary-foreground text-center py-1 text-sm font-bold rounded-t-lg">Most Popular</div>}
                 <CardHeader className="items-center text-center">
-                  <p className="text-lg font-medium">{plan.duration}</p>
+                  <p className="text-lg font-medium bg-primary/10 text-primary px-4 py-1 rounded-full">{plan.duration}</p>
                   <CardTitle className="text-2xl font-headline">{plan.title}</CardTitle>
                   <div className="text-4xl font-bold text-primary">{plan.price}</div>
                   <p className="text-sm text-primary font-bold">{plan.period}</p>
