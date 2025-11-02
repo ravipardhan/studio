@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { Check, Flame, Users, RadioTower, Target, BadgeCheck } from 'lucide-react';
+import { Check, TrendingUp, Users, RadioTower, Target, BadgeCheck } from 'lucide-react';
 import placeholderImages from '@/lib/placeholder-images.json';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
@@ -68,7 +68,7 @@ export default function AboutPage() {
                         <Card className="shadow-lg">
                             <CardHeader>
                                 <CardTitle className="flex items-center justify-center text-2xl font-headline">
-                                    <Flame className="w-7 h-7 mr-2 text-accent" />
+                                    <TrendingUp className="w-7 h-7 mr-2 text-accent" />
                                     Top 5 Reasons People Choose Us
                                  </CardTitle>
                             </CardHeader>
