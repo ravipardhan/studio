@@ -191,13 +191,17 @@ export default function Home() {
             {features.map((feature, index) => {
               const Icon = feature.icon;
               return (
-                <div key={index} className="flex flex-col items-center text-center gap-2">
+                <Card key={index} className="text-center hover:shadow-lg transition-shadow">
+                  <CardHeader className="items-center">
                     <div className="rounded-full bg-primary/10 p-4 text-primary">
                         <Icon className="h-8 w-8" />
                     </div>
+                  </CardHeader>
+                  <CardContent>
                     <h3 className="text-xl font-bold font-headline">{feature.title}</h3>
-                    <p className="text-muted-foreground text-sm">{feature.description}</p>
-                </div>
+                    <p className="text-muted-foreground text-sm mt-2">{feature.description}</p>
+                  </CardContent>
+                </Card>
               )
             })}
           </div>
