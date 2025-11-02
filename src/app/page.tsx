@@ -1,3 +1,4 @@
+
 import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowRight, CheckCircle, Star, Briefcase, Users, TrendingUp, BrainCircuit } from 'lucide-react';
@@ -34,7 +35,7 @@ const coursePlans = [
     {
         duration: '1 Month',
         title: 'Basic Business Course',
-        price: '₹999',
+        price: '₹4999',
         period: 'Complete Course',
         features: [
             '24 Lessons (30 Minutes Each)',
@@ -51,7 +52,7 @@ const coursePlans = [
     {
         duration: '3 Months',
         title: 'Basic Business Course',
-        price: '₹999',
+        price: '₹4999',
         period: 'Per Month',
         features: [
             '90 Lessons (30 Minutes Each)',
