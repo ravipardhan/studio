@@ -126,7 +126,7 @@ const faqs = [
     },
     {
         question: "What is the format of the classes?",
-        answer: "Our entrepreneurship course is designed for flexible and practical learning. You will get step-by-step recorded lessons to learn at your own pace, along with comprehensive course materials including guides, templates, and resources. You can also join live interactive sessions to clarify doubts and engage with instructors and peers. The course offers flexible timing, allowing you to learn anytime, anywhere. Through practical assignments and real-world projects, you will apply your knowledge and gain the confidence to start or grow your own business."
+        answer: "Our entrepreneurship course offers flexible, practical learning with step-by-step recorded lessons, comprehensive materials, and live sessions. Complete real-world projects and gain the skills and confidence to start or grow your business."
     },
     {
         question: "Will I get a certificate?",
