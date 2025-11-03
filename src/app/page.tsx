@@ -263,7 +263,7 @@ export default function Home() {
             <div className="space-y-4">
                  <h2 className="text-3xl font-bold font-headline tracking-tighter sm:text-4xl">COURSE OVERVIEW</h2>
                  <p className="text-muted-foreground">
-                    Growth Passives offers dynamic 1, 3, and 6-month Business Entrepreneurship Programs designed to empower aspiring entrepreneurs to build, scale, and sustain successful ventures. Each program blends practical learning with real-world application, giving you the tools, mindset, and global outlook needed to thrive.
+                    Turn Your Ideas Into a Successful Business! If you dream of starting your own business but don’t know where to begin — this course is for you. Our Business Entrepreneurship Program is designed to guide aspiring entrepreneurs step-by-step from idea to launch. Whether you’re a student, working professional, homemaker, or retiree, this program helps you build, grow, and manage your own business confidently.
                  </p>
                  <p className="text-muted-foreground">
                     Through interactive sessions, live projects, case studies, and mentorship, you will learn how to transform ideas into profitable enterprises.
