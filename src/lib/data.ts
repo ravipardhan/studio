@@ -184,6 +184,32 @@ export const courses: Course[] = [
       'Improving negotiation and conflict resolution abilities',
       'Building a strong personal brand and professional network'
     ]
+  },
+  {
+    id: 8,
+    slug: 'sales-mastery',
+    title: 'Sales Mastery: From Prospect to Partner',
+    description: 'Learn the art and science of modern sales to build lasting customer relationships and drive revenue.',
+    longDescription: 'This course dives deep into advanced sales methodologies, negotiation tactics, and client management strategies. You will learn how to build a predictable sales pipeline, master the art of the pitch, and turn one-time customers into long-term partners. Ideal for sales professionals, founders, and anyone looking to master the skill of selling.',
+    price: 129.99,
+    instructor: {
+      name: 'Michael Brown',
+      bio: 'Executive coach and former CEO who scaled his company from 5 to 500 employees before a successful exit.',
+      avatarId: 'instructor-4'
+    },
+    duration: '6 weeks',
+    level: 'Intermediate',
+    imageUrl: placeholderImages.placeholderImages.find(p => p.id === 'course-8')?.imageUrl || '',
+    imageHint: placeholderImages.placeholderImages.find(p => p.id === 'course-8')?.imageHint || '',
+    rating: 5,
+    category: 'Sales',
+    whatYoullLearn: [
+      'Advanced prospecting and lead generation techniques',
+      'Crafting and delivering a winning sales pitch',
+      'Mastering negotiation and closing strategies',
+      'Building long-term client relationships and maximizing lifetime value',
+      'Leveraging technology to accelerate the sales cycle'
+    ]
   }
 ];
 
@@ -259,5 +285,3 @@ export const orders: Order[] = [
     ]
   }
 ]
-
-    
