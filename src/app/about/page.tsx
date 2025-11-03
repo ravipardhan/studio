@@ -7,7 +7,7 @@ import Link from 'next/link';
 
 const topReasons = [
     { icon: Check, text: 'Practical Business Training from Scratch' },
-    { icon: Users, text: 'One-to-One Mentorship & Guidance' },
+    { icon: Users, text: 'Expert-Led Training & Mentorship' },
     { icon: RadioTower, text: 'Real Business Projects & Launch Support' },
     { icon: BadgeCheck, text: 'Affordable for Every Budget (Start from ₹0 to ₹1 Cr)' },
     { icon: Target, text: 'Lifetime Access to Premium Content & Community' }
