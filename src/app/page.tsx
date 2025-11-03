@@ -122,7 +122,7 @@ const testimonials = [
 const faqs = [
     {
         question: "Who are these courses for?",
-        answer: "Our courses are designed for aspiring entrepreneurs, startup founders, students, and professionals who want to develop a strong business acumen and entrepreneurial mindset. Whether you have a new idea or want to grow an existing business, our programs are for you."
+        answer: "Our courses are designed for aspiring entrepreneurs, startup founders, students, and professionals who want to start a business from scratch and develop a strong business acumen and entrepreneurial mindset. Whether you have a new idea or want to grow an existing business, our programs are for you."
     },
     {
         question: "What is the format of the classes?",
