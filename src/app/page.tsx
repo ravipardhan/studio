@@ -126,7 +126,7 @@ const faqs = [
     },
     {
         question: "What is the format of the classes?",
-        answer: "We offer a blend of live one-on-one sessions with mentors, easy-to-follow recorded classes that you can watch at your own pace, and practical assignments. This hybrid model ensures you get personalized guidance while having the flexibility to learn anytime, anywhere."
+        answer: "Our entrepreneurship course is designed for flexible and practical learning. You will get step-by-step recorded lessons to learn at your own pace, along with comprehensive course materials including guides, templates, and resources. You can also join live interactive sessions to clarify doubts and engage with instructors and peers. The course offers flexible timing, allowing you to learn anytime, anywhere. Through practical assignments and real-world projects, you will apply your knowledge and gain the confidence to start or grow your own business."
     },
     {
         question: "Will I get a certificate?",
