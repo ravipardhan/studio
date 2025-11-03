@@ -20,7 +20,6 @@ const navLinks = [
   { href: '/courses', label: 'Courses' },
   { href: '/about', label: 'About Us' },
   { href: '/#pricing', label: 'Pricing' },
-  { href: '/ai-recommender', label: 'AI Recommender' },
   { href: '/faq', label: 'FAQ' },
   { href: '/contact', label: 'Contact' },
 ];
