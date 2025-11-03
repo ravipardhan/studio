@@ -272,11 +272,14 @@ export default function Home() {
             <div className="space-y-4 rounded-lg bg-card p-6 shadow-md">
                 <h3 className="text-2xl font-bold font-headline">Learning Outcomes</h3>
                 <ul className="space-y-3">
-                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Develop a clear, actionable business growth plan.</span></li>
-                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Gain confidence and skills to launch, manage, or scale your venture.</span></li>
-                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Understand core principles of business innovation, finance, and leadership.</span></li>
-                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Build a strong network of entrepreneurs, mentors, and experts.</span></li>
-                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Acquire a global perspective and adapt to changing market dynamics.</span></li>
+                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>How to turn your business idea into a real, profitable venture</span></li>
+                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Create a complete business plan and model from scratch</span></li>
+                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Master marketing, sales, and branding strategies</span></li>
+                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Learn financial management and funding options</span></li>
+                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Build leadership, confidence, and communication skills</span></li>
+                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Gain insights into e-commerce, digital marketing, and business growth</span></li>
+                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Understand legal setup and business registration</span></li>
+                    <li className="flex items-start"><CheckCircle className="w-5 h-5 text-primary mr-3 mt-1 flex-shrink-0" /><span>Access 150+ business ideas — start with ₹10,000 and scale up to ₹1 crore</span></li>
                 </ul>
             </div>
         </div>
