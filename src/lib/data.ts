@@ -1,3 +1,4 @@
+
 import type { Course, Testimonial, Order } from './types';
 import placeholderImages from './placeholder-images.json';
 
@@ -157,6 +158,32 @@ export const courses: Course[] = [
       'Working with engineering and design teams',
       'Prioritization frameworks and roadmap planning'
     ]
+  },
+  {
+    id: 7,
+    slug: 'personality-development-soft-skills',
+    title: 'Personality Development & Soft Skills',
+    description: 'Enhance your professional presence and communication skills.',
+    longDescription: 'This course focuses on building confidence, improving communication, and developing the soft skills necessary to succeed in any business environment. From body language to public speaking, you will learn how to present yourself effectively and build strong professional relationships.',
+    price: 49.99,
+    instructor: {
+      name: 'Emily White',
+      bio: 'Communication coach and corporate trainer specializing in leadership presence and soft skills development.',
+      avatarId: 'instructor-3'
+    },
+    duration: '4 weeks',
+    level: 'Beginner',
+    imageUrl: placeholderImages.placeholderImages.find(p => p.id === 'course-7')?.imageUrl || '',
+    imageHint: placeholderImages.placeholderImages.find(p => p.id === 'course-7')?.imageHint || '',
+    rating: 5,
+    category: 'Personal Development',
+    whatYoullLearn: [
+      'Mastering confident body language and first impressions',
+      'Developing clear and persuasive communication skills',
+      'Techniques for effective public speaking and presentations',
+      'Improving negotiation and conflict resolution abilities',
+      'Building a strong personal brand and professional network'
+    ]
   }
 ];
 
@@ -232,3 +259,5 @@ export const orders: Order[] = [
     ]
   }
 ]
+
+    
